@@ -1,0 +1,5 @@
+{
+  "name": "Student Performance Dashboard",
+  "description": "An interactive dashboard to visualize and analyze student test results from a pre-test, post-test, and retention test study on AI-enhanced video learning.",
+  "requestFramePermissions": []
+}
